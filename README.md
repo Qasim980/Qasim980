@@ -28,7 +28,7 @@ I work in IT support at a Managed Service Provider, where my day-to-day has grow
 
 Seeing the same problems come up again and again made me want to work on the other side, building infrastructure that's automated, repeatable and doesn't break at 3am.
 
-So I'm now working through a hands-on **DevOps roadmap with [CoderCo](https://coderco.io)** and documenting everything I build here.
+So I'm now working through a hands-on **DevOps roadmap with CoderCo and documenting everything I build here.
 
 - 🎓 BSc (Hons) Computer Science, Brunel University
 - ☁️ Microsoft Certified: Azure Fundamentals (AZ-900)
@@ -37,6 +37,13 @@ So I'm now working through a hands-on **DevOps roadmap with [CoderCo](https://co
 ---
 
 - #### Featured Projects
+
+- [**Highly Available Web Tier on AWS**](https://github.com/Qasim980/devops-learning/blob/main/06-aws/assignment-2/README.md)
+• Built a custom **VPC** with public/private subnets, route tables, Internet and NAT Gateways, Security Groups, a
+bastion host and a **CloudWatch** alarm.
+• Ran EC2 web servers behind an Application Load Balancer and Auto Scaling Group, served over HTTPS on a
+custom subdomain via **Route 53** and ACM.
+• Tore down billable resources (ALB, NAT Gateway, Elastic IP) after testing to keep costs down.
 
 - [**Turnstile - Multi-Container Visit Counter**](https://github.com/Qasim980/turnstile)
   A visit counter built from three containers managed with **Docker Compose**. **NGINX** acts as a reverse proxy and forwards each request to a **Flask** app, which stores the visit count in **Redis**. Each page shows your visitor number and which container served you.
